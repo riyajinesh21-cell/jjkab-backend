@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+yfinance
+pandas
+numpy
+google-generativeai
+firebase-admin
+python-multipart
+pydantic
+scikit-learn
+httpx
